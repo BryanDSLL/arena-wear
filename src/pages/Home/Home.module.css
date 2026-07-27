@@ -1,0 +1,9 @@
+@reference "../../index.css";
+
+.main {
+  @apply w-full;
+}
+
+.section {
+  @apply bg-bg-app;
+}

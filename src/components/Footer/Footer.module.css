@@ -1,0 +1,125 @@
+@reference "../../index.css";
+
+.footer {
+  @apply w-full;
+}
+
+.newsletter {
+  @apply flex flex-col items-center text-center py-16 px-6;
+  border-top: 1px solid var(--color-border);
+}
+
+.newsletterIcon {
+  @apply text-text-secondary mb-4;
+}
+
+.newsletterTitle {
+  @apply text-2xl md:text-3xl font-bold uppercase tracking-wide text-text-primary mb-3;
+}
+
+.newsletterSubtitle {
+  @apply text-text-secondary text-sm mb-8;
+}
+
+.newsletterForm {
+  @apply flex flex-col sm:flex-row gap-0 max-w-lg w-full;
+}
+
+.newsletterInput {
+  @apply flex-1 bg-bg-input border border-color-border px-5 py-3 text-sm text-text-primary placeholder-text-tertiary focus:border-border-hover transition-colors;
+}
+
+.newsletterBtn {
+  @apply bg-white text-black px-8 py-3 uppercase tracking-widest text-sm font-bold cursor-pointer hover:bg-transparent hover:text-white border border-white transition-all duration-300;
+}
+
+.benefits {
+  @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto px-6 py-10;
+  border-top: 1px solid var(--color-border);
+}
+
+.benefitItem {
+  @apply flex items-center gap-4;
+}
+
+.benefitIcon {
+  @apply text-text-secondary shrink-0;
+}
+
+.benefitTitle {
+  @apply block text-sm font-bold uppercase tracking-wider text-text-primary;
+}
+
+.benefitDesc {
+  @apply block text-xs text-text-secondary;
+}
+
+.main {
+  @apply py-16 px-6;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-card);
+}
+
+.mainGrid {
+  @apply max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12;
+}
+
+.brandColumn {
+  @apply flex flex-col gap-4;
+}
+
+.footerLogo {
+  @apply h-16 w-auto self-start;
+  filter: invert(1);
+}
+
+.brandDescription {
+  @apply text-sm text-text-secondary leading-relaxed;
+}
+
+.contactInfo {
+  @apply flex flex-col gap-2 mt-2;
+}
+
+.contactItem {
+  @apply flex items-center gap-2 text-sm text-text-secondary hover:text-text-primary transition-colors;
+}
+
+.linksColumn {
+  @apply flex flex-col gap-4;
+}
+
+.columnTitle {
+  @apply text-sm font-bold uppercase tracking-widest text-text-primary pb-2;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.linksList {
+  @apply flex flex-col gap-3;
+}
+
+.footerLink {
+  @apply text-sm text-text-secondary hover:text-text-primary transition-colors;
+}
+
+.paymentColumn {
+  @apply flex flex-col gap-4;
+}
+
+.paymentGrid {
+  @apply grid grid-cols-3 gap-2;
+}
+
+.paymentBadge {
+  @apply flex items-center justify-center bg-bg-input border border-color-border rounded-sm px-3 py-2 text-xs font-bold text-text-secondary uppercase tracking-wider;
+}
+
+.bottom {
+  @apply py-6 text-center;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-card);
+}
+
+.copyright {
+  @apply text-xs text-text-tertiary;
+}

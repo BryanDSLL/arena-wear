@@ -1,0 +1,71 @@
+@reference "../../index.css";
+
+.container {
+  @apply w-full py-20 overflow-hidden;
+}
+
+.header {
+  @apply max-w-7xl mx-auto px-6 mb-12;
+}
+
+.title {
+  @apply text-3xl md:text-5xl font-bold uppercase tracking-widest text-text-primary mb-2;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.subtitle {
+  @apply text-text-secondary font-medium tracking-wide;
+}
+
+.carouselWrapper {
+  @apply relative flex items-center justify-center max-w-7xl mx-auto px-6;
+}
+
+.controlButton {
+  @apply absolute z-10 w-14 h-14 rounded-full border border-color-border flex items-center justify-center text-text-secondary transition-all duration-300 bg-bg-app/80 backdrop-blur-sm cursor-pointer;
+}
+
+.controlButton:hover:not(:disabled) {
+  @apply text-white border-white bg-white/10;
+}
+
+.controlButton:disabled {
+  @apply opacity-20 cursor-not-allowed;
+}
+
+.controlLeft {
+  @apply -left-2 md:left-0;
+}
+
+.controlRight {
+  @apply -right-2 md:right-0;
+}
+
+.carouselContainer {
+  @apply w-full overflow-hidden mx-12;
+}
+
+.carousel {
+  @apply flex gap-6 overflow-x-auto pb-4;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.carouselItem {
+  @apply shrink-0 w-[300px] md:w-[350px];
+}
+
+.indicators {
+  @apply flex items-center justify-center gap-2 mt-8;
+}
+
+.indicator {
+  @apply w-2 h-2 rounded-full bg-color-border transition-all duration-300 cursor-pointer;
+}
+
+.indicatorActive {
+  @apply w-8 bg-white;
+}

@@ -1,0 +1,118 @@
+@reference "../../index.css";
+
+.main {
+  @apply w-full max-w-7xl mx-auto px-6 pt-32 pb-20 md:pt-40;
+}
+
+.emptyMain {
+  @apply w-full max-w-7xl mx-auto px-6 pt-32 pb-20 md:pt-40 min-h-[70vh] flex items-center justify-center;
+}
+
+.emptyContainer {
+  @apply flex flex-col items-center gap-8;
+}
+
+.emptyTitle {
+  @apply text-2xl md:text-4xl font-black uppercase tracking-tighter text-white;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.backButton {
+  @apply px-8 py-4 bg-white text-black font-bold uppercase tracking-wider text-sm hover:bg-white/90 transition-colors;
+}
+
+.header {
+  @apply mb-12 border-b border-color-border pb-6;
+}
+
+.title {
+  @apply text-3xl md:text-5xl font-black uppercase tracking-tighter text-white;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.content {
+  @apply grid grid-cols-1 lg:grid-cols-3 gap-12 items-start;
+}
+
+.formSection {
+  @apply lg:col-span-2 flex flex-col gap-12;
+}
+
+.formGroup {
+  @apply flex flex-col gap-6;
+}
+
+.sectionTitle {
+  @apply text-lg font-bold uppercase tracking-widest text-white border-b border-color-border/50 pb-4;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.inputGrid {
+  @apply flex flex-col gap-4;
+}
+
+.inputRow {
+  @apply grid grid-cols-2 gap-4;
+}
+
+.inputField {
+  @apply flex flex-col gap-2;
+}
+
+.inputField label {
+  @apply text-xs uppercase tracking-widest font-bold text-text-secondary;
+}
+
+.inputField input {
+  @apply bg-bg-card border border-color-border rounded-sm px-4 py-3 text-white focus:outline-none focus:border-white transition-colors;
+}
+
+.submitBtn {
+  @apply w-full py-5 bg-white text-black font-black uppercase tracking-widest text-base hover:bg-white/90 transition-all duration-300 rounded-sm mt-4 disabled:opacity-50 disabled:cursor-not-allowed;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.summarySection {
+  @apply bg-bg-card border border-color-border rounded-sm p-6 lg:p-8 flex flex-col sticky top-32;
+}
+
+.summaryItems {
+  @apply flex flex-col gap-6 mb-8 mt-6;
+}
+
+.summaryItem {
+  @apply flex gap-4 items-center;
+}
+
+.summaryImage {
+  @apply w-16 h-20 object-cover bg-black rounded-sm border border-color-border/50;
+}
+
+.summaryDetails {
+  @apply flex flex-col gap-1 flex-1;
+}
+
+.summaryName {
+  @apply text-sm font-bold text-white uppercase tracking-wider;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.summaryOptions {
+  @apply text-xs text-text-secondary uppercase tracking-widest;
+}
+
+.summaryPrice {
+  @apply text-sm font-bold text-white;
+}
+
+.totals {
+  @apply flex flex-col gap-4 border-t border-color-border pt-6;
+}
+
+.totalRow {
+  @apply flex justify-between items-center text-sm text-text-secondary uppercase tracking-widest;
+}
+
+.finalTotalRow {
+  @apply flex justify-between items-center text-lg font-bold text-white uppercase tracking-widest mt-2 pt-4 border-t border-color-border/50;
+}

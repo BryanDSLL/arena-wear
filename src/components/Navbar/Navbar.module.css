@@ -1,0 +1,45 @@
+@reference "../../index.css";
+
+.navbar {
+  @apply fixed top-0 left-0 w-full z-50 transition-all duration-300;
+  background: rgba(13, 13, 13, 0.7);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.container {
+  @apply max-w-7xl mx-auto px-6 h-24 flex items-center justify-between;
+}
+
+.logoContainer {
+  @apply flex items-center shrink-0;
+}
+
+.logo {
+  @apply h-32 w-auto;
+  filter: invert(1);
+}
+
+.links {
+  @apply hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2;
+}
+
+.link {
+  @apply text-sm uppercase tracking-widest font-medium text-text-secondary hover:text-white transition-colors;
+}
+
+.actions {
+  @apply flex items-center gap-6;
+}
+
+.iconButton {
+  @apply text-text-secondary hover:text-white transition-colors bg-transparent border-none cursor-pointer flex items-center justify-center;
+}
+
+.cartIconWrapper {
+  @apply relative flex items-center justify-center;
+}
+
+.cartBadge {
+  @apply absolute -top-2 -right-2 bg-white text-black text-[10px] font-bold h-4 min-w-[1rem] px-1 rounded-full flex items-center justify-center leading-none;
+}
