@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
 import { CartDrawer } from '@/components/CartDrawer';
+import { ScrollToTop } from '@/components/ScrollToTop';
 
 const Home = lazy(() => import('@/pages/Home').then(module => ({ default: module.Home })));
 const Collection = lazy(() => import('@/pages/Collection').then(module => ({ default: module.Collection })));
@@ -19,6 +20,7 @@ const LoadingFallback = () => (
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Navbar />
       <CartDrawer />
       <Suspense fallback={<LoadingFallback />}>

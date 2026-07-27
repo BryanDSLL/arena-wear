@@ -1,8 +1,19 @@
+import { useState, FormEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, Clock, RefreshCw, Truck, CreditCard } from 'lucide-react';
+import { Mail, Phone, Clock, RefreshCw, Truck, CreditCard, CheckCircle2 } from 'lucide-react';
 import styles from './Footer.module.css';
 
 export const Footer = () => {
+  const [email, setEmail] = useState('');
+  const [isSubscribed, setIsSubscribed] = useState(false);
+
+  const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (email.trim()) {
+      setIsSubscribed(true);
+    }
+  };
+
   return (
     <footer className={styles.footer}>
       <section className={styles.newsletter}>
@@ -13,17 +24,29 @@ export const Footer = () => {
         <p className={styles.newsletterSubtitle}>
           Cadastre-se e receba dicas, promoções e lançamentos.
         </p>
-        <form className={styles.newsletterForm} onSubmit={(e) => e.preventDefault()}>
-          <input
-            type="email"
-            placeholder="Digite o seu e-mail..."
-            className={styles.newsletterInput}
-            aria-label="Seu e-mail"
-          />
-          <button type="submit" className={styles.newsletterBtn}>
-            Cadastrar
-          </button>
-        </form>
+        {isSubscribed ? (
+          <div className={styles.newsletterSuccess} role="status" aria-live="polite">
+            <CheckCircle2 size={24} className={styles.successIcon} />
+            <span className={styles.successText}>
+              E-mail cadastrado com sucesso! Em breve você receberá nossas novidades.
+            </span>
+          </div>
+        ) : (
+          <form className={styles.newsletterForm} onSubmit={handleSubmit}>
+            <input
+              type="email"
+              required
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="Digite o seu e-mail..."
+              className={styles.newsletterInput}
+              aria-label="Seu e-mail para novidades"
+            />
+            <button type="submit" className={styles.newsletterBtn}>
+              Cadastrar
+            </button>
+          </form>
+        )}
       </section>
 
       <section className={styles.benefits}>

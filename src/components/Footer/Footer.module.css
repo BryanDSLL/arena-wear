@@ -33,6 +33,19 @@
   @apply bg-white text-black px-8 py-3 uppercase tracking-widest text-sm font-bold cursor-pointer hover:bg-transparent hover:text-white border border-white transition-all duration-300;
 }
 
+.newsletterSuccess {
+  @apply flex items-center justify-center gap-3 bg-bg-input border border-color-border py-3 px-6 max-w-lg w-full transition-all duration-300;
+}
+
+.successIcon {
+  color: var(--color-success);
+  @apply shrink-0;
+}
+
+.successText {
+  @apply text-sm font-medium text-text-primary;
+}
+
 .benefits {
   @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto px-6 py-10;
   border-top: 1px solid var(--color-border);
