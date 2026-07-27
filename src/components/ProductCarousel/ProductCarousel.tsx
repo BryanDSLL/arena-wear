@@ -127,7 +127,6 @@ export const ProductCarousel = ({ title, subtitle, showIndicators, products }: P
           {Array.from({ length: maxIndex + 1 }).map((_, index) => (
             <button
               key={index}
-              aria-label={`Ir para a página ${index + 1}`}
               onClick={() => {
                 if (!carouselRef.current) return;
                 const itemWidth = carouselRef.current.children[0].clientWidth + 24;
